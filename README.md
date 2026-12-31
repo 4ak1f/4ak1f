@@ -1,41 +1,43 @@
 ## Hi, I'm Aakif 👋
 
-Computer Applications graduate (**Aligarh Muslim University**, 2026) building software with applied machine
-learning, computer vision and cybersecurity.
+I like building things that catch what tired people miss: an invoice billed for goods that never arrived,
+a spreadsheet export that quietly broke, a risky dependency hiding three levels deep.
 
-- 🎯 Open to **full-time remote roles** in software and machine learning engineering
-- 🔨 Now building: **PhishLens** (phishing warnings) and **OpsLedger** (invoice reconciliation)
-- 📍 Aligarh, India · IELTS Academic 7.5
-- 📧 gm1836@myamu.ac.in
+I finished my Computer Applications degree at **Aligarh Muslim University** in 2026, and I'm looking for a
+team where I can learn fast, do careful work and be someone people can rely on.
 
-### 📌 Featured projects
+One thing you should know about how I work: I'd rather show you an honest number than an impressive one.
+The first version of my invoice checker imported **none** of 300 real invoices. It now imports 182. It still
+gets about one line in four wrong, and the README says so.
 
-**[AgentGuard](https://github.com/4ak1f/agentguard)**: records AI agent tool calls, replays them offline and
-fails CI when behaviour breaks a policy. Python, no runtime dependencies.
+If something here made you curious, say hello. A real message gets a real reply.
 
-**[DataSentinel](https://github.com/4ak1f/datasentinel)**: catches broken recurring CSV/XLSX exports with
-schema and anomaly checks, then quarantines a copy.
+### What I've been building
 
-**[SupplyGraph](https://github.com/4ak1f/supplygraph)**: ranks vulnerable dependencies from a CycloneDX SBOM
-using OSV and CISA KEV, with the path that pulls each one in.
+**[OpsLedger](https://github.com/4ak1f/opsledger)** · *did we get what we're paying for?*
+Lines up purchase orders, delivery notes and invoices, and shows the exact line behind every mismatch.
 
-**[CDMS](https://github.com/4ak1f/CDMS)**: crowd monitoring platform with a VGG16 + dilated CNN density model,
-YOLOv8, a FastAPI backend and a React dashboard.
+**[AgentGuard](https://github.com/4ak1f/agentguard)** · *what did the AI agent actually do?*
+Records its tool calls, replays them offline and fails CI when a rule is broken.
 
-**AI Malware Detector**: Random Forest and SVM classification of
-Windows Sysmon telemetry with a Splunk dashboard.
+**[DataSentinel](https://github.com/4ak1f/datasentinel)** · *is today's export as sane as yesterday's?*
+Catches broken recurring CSV and Excel files and sets a copy aside.
 
-**[ai-cyber-incident-classification](https://github.com/4ak1f/ai-cyber-incident-classification)**: machine
-learning workflow that classifies cyber incidents.
+**[SupplyGraph](https://github.com/4ak1f/supplygraph)** · *which vulnerability first?*
+Ranks risky dependencies and shows the path that pulled each one in.
 
-**Sysmon and Splunk lab**: two-VM lab with Sysmon rules and Splunk
-dashboards for endpoint threat analysis.
+**[CDMS](https://github.com/4ak1f/CDMS)** · *how crowded is it?*
+Crowd monitoring with a density model, YOLOv8, FastAPI and a React dashboard.
 
-### 🛠 Skills
+**Security work:** a Windows Sysmon malware detector, a Sysmon and Splunk lab, and
+[cyber incident classification](https://github.com/4ak1f/ai-cyber-incident-classification).
 
-**Languages:** Python, JavaScript, C, SQL
-**ML:** PyTorch, scikit-learn, OpenCV, YOLOv8
-**Web:** FastAPI, React, Tailwind CSS, PostgreSQL, SQLite
-**Security:** Sysmon, Splunk, Kali Linux
+### What I work with
 
+Python, JavaScript, C, SQL · FastAPI, React, Tailwind, PostgreSQL, SQLite · PyTorch, scikit-learn, OpenCV,
+YOLOv8 · Sysmon, Splunk, Kali Linux
+
+### Say hello
+
+📍 Aligarh, India · open to **full-time remote roles** · IELTS Academic 7.5
 [LinkedIn](https://www.linkedin.com/in/aakif-mustafa-38b8a3271/) · [Email](mailto:gm1836@myamu.ac.in)
