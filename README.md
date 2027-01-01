@@ -22,8 +22,9 @@ Turns a Windows event log into cases you can replay, showing which process start
 attack got.
 
 **[AgentGuard](https://github.com/4ak1f/agentguard)** · *is it safe to let this agent act?*
-Flags and blocks tool calls that break your rules, and stops a release when the agent has got worse. On
-AgentDojo's recorded attacks it flags 94% of the successful ones, and also 25% of clean runs.
+Stops a coding agent before it deletes your home folder or drops a table. On 88,149 tool calls from public
+sessions the built-in rules denied none by mistake and asked a person 42 times. It also catches planted
+instructions and blocks a release when an agent gets worse.
 
 **[DataSentinel](https://github.com/4ak1f/datasentinel)** · *is today's export as sane as yesterday's?*
 Catches broken recurring CSV and Excel files and sets a copy aside.
