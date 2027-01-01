@@ -22,8 +22,8 @@ Turns a Windows event log into cases you can replay, showing which process start
 attack got.
 
 **[AgentGuard](https://github.com/4ak1f/agentguard)** · *is it safe to let this agent act?*
-Stops a coding agent before it deletes your home folder or drops a table. On 88,149 tool calls from public
-sessions the built-in rules denied none by mistake and asked a person 42 times. It also catches planted
+Stops Claude Code, Codex, Gemini CLI or Cursor before a command deletes your home folder or drops a table.
+On 88,149 tool calls from public sessions it denied none and asked a person 92 times. It also catches planted
 instructions and blocks a release when an agent gets worse.
 
 **[DataSentinel](https://github.com/4ak1f/datasentinel)** · *is today's export as sane as yesterday's?*
