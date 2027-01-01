@@ -17,6 +17,10 @@ If something here made you curious, say hello. A real message gets a real reply.
 **[OpsLedger](https://github.com/4ak1f/opsledger)** · *did we get what we're paying for?*
 Lines up purchase orders, delivery notes and invoices, and shows the exact line behind every mismatch.
 
+**[CaseWeaver](https://github.com/4ak1f/caseweaver)** · *what happened on this machine?*
+Turns a Windows event log into cases you can replay, showing which process started which and how far the
+attack got.
+
 **[AgentGuard](https://github.com/4ak1f/agentguard)** · *what did the AI agent actually do?*
 Records its tool calls, replays them offline and fails CI when a rule is broken.
 
