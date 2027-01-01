@@ -21,8 +21,9 @@ Lines up purchase orders, delivery notes and invoices, and shows the exact line 
 Turns a Windows event log into cases you can replay, showing which process started which and how far the
 attack got.
 
-**[AgentGuard](https://github.com/4ak1f/agentguard)** · *what did the AI agent actually do?*
-Records its tool calls, replays them offline and fails CI when a rule is broken.
+**[AgentGuard](https://github.com/4ak1f/agentguard)** · *is it safe to let this agent act?*
+Flags and blocks tool calls that break your rules, and stops a release when the agent has got worse. On
+AgentDojo's recorded attacks it flags 94% of the successful ones, and also 25% of clean runs.
 
 **[DataSentinel](https://github.com/4ak1f/datasentinel)** · *is today's export as sane as yesterday's?*
 Catches broken recurring CSV and Excel files and sets a copy aside.
