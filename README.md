@@ -1,4 +1,4 @@
-## Hi, I'm Aakif 👋
+## Hi, I'm Aakif Mustafa Ahmad 👋
 
 I like building things that catch what tired people miss: an invoice billed for goods that never arrived,
 a spreadsheet export that quietly broke, a risky dependency hiding three levels deep.
@@ -46,4 +46,4 @@ YOLOv8 · Sysmon, Splunk, Kali Linux
 ### Say hello
 
 📍 Aligarh, India · open to **full-time remote roles** · IELTS Academic 7.5
-[LinkedIn](https://www.linkedin.com/in/aakif-mustafa-38b8a3271/) · [Email](mailto:gm1836@myamu.ac.in)
+[LinkedIn](https://www.linkedin.com/in/aakif-mustafa-ahmad-38b8a3271/) · [Email](mailto:gm1836@myamu.ac.in)
